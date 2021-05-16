@@ -1,1 +1,4 @@
-Welcome to the Hadoop wiki!
+**TRADITIONAL DECISION MAKING **
+
+LINK OF LUCID CHART : https://lucid.app/lucidspark/9086e026-905e-4367-93d7-914c6891beef/edit?beaconFlowId=B208305EAF90183C#
+
